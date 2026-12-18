@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: #0a0a0a; color: #fff; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+.card { background: #1a1a1a; border-radius: 8px; padding: 20px; margin: 10px 0; }
+.btn { background: #3b82f6; color: #fff; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; }
+.btn:hover { background: #2563eb; }
+.input { width: 100%; padding: 10px; margin: 8px 0; border-radius: 6px; border: 1px solid #333; background: #111; color: #fff; }
+.link { color: #3b82f6; text-decoration: none; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+h1 { margin-bottom: 20px; }
+h2 { margin-bottom: 15px; }
+p { margin-bottom: 10px; line-height: 1.5; }
+.status { display: inline-block; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+.status.completed { background: #16a34a; }
+.status.pending { background: #ca8a04; }
+.status.failed { background: #dc2626; }

@@ -1,0 +1,10 @@
+name = "shieldstack-frontend"
+compatibility_date = "2024-12-01"
+
+[build]
+command = "npm run build"
+cwd = "."
+watch_dir = "app"
+
+[site]
+bucket = ".next"
