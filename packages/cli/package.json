@@ -1,0 +1,11 @@
+{
+  "name": "shieldstack-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "shieldstack-cli": "src/index.ts"
+  },
+  "dependencies": {
+    "commander": "^14.0.0"
+  }
+}

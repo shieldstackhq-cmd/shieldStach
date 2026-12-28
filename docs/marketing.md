@@ -10,12 +10,12 @@
 2. **Developer Community**: GitHub repos, dev.to, Hacker News
 3. **LinkedIn**: Target CTOs and founders
 4. **Product Hunt**: Launch with "Security-first SaaS" angle
-5. **Partnerships**: Integrate with Vercel, Netlify, Neon
+5. **Partnerships**: Integrate with Cloudflare, Netlify, Neon
 
 ## Messaging
-- "Stop worrying about security. ShieldStack handles it."
-- "SOC2 in 30 days, not 6 months"
-- "OWASP Top 10 protected by default"
+- "Template questionnaire answers, 10 fetch-based OWASP checks, and compliance checklists in one dashboard."
+- "Prepare for SOC 2 readiness with a checklist. ShieldX is not an auditor and does not certify SOC 2."
+- "Seven fetch-based OWASP checks per scan. Automated checks do not replace a penetration test."
 
 ## Launch Strategy
 1. Week 1: Private beta with 50 SaaS founders

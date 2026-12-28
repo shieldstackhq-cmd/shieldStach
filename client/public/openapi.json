@@ -1,0 +1,1264 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ShieldX API",
+    "version": "1.0.0",
+    "description": "Security readiness API for SaaS teams"
+  },
+  "paths": {
+    "/api/actions": {
+      "get": {
+        "summary": "GET /api/actions",
+        "tags": [
+          "actions"
+        ]
+      }
+    },
+    "/api/actions/:id/approve": {
+      "post": {
+        "summary": "POST /api/actions/:id/approve",
+        "tags": [
+          "actions"
+        ]
+      }
+    },
+    "/api/actions/:id/complete": {
+      "post": {
+        "summary": "POST /api/actions/:id/complete",
+        "tags": [
+          "actions"
+        ]
+      }
+    },
+    "/api/actions/:id/dismiss": {
+      "post": {
+        "summary": "POST /api/actions/:id/dismiss",
+        "tags": [
+          "actions"
+        ]
+      }
+    },
+    "/api/admin/audit": {
+      "get": {
+        "summary": "GET /api/admin/audit",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/health": {
+      "get": {
+        "summary": "GET /api/admin/health",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/overview": {
+      "get": {
+        "summary": "GET /api/admin/overview",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/support-queue": {
+      "get": {
+        "summary": "GET /api/admin/support-queue",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/tenants": {
+      "get": {
+        "summary": "GET /api/admin/tenants",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/tenants/:id": {
+      "get": {
+        "summary": "GET /api/admin/tenants/:id",
+        "tags": [
+          "admin"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/admin/tenants/:id",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/tenants/:id/activate": {
+      "post": {
+        "summary": "POST /api/admin/tenants/:id/activate",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/tenants/:id/suspend": {
+      "post": {
+        "summary": "POST /api/admin/tenants/:id/suspend",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/trends": {
+      "get": {
+        "summary": "GET /api/admin/trends",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/users": {
+      "get": {
+        "summary": "GET /api/admin/users",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/admin/users/:id/revoke-sessions": {
+      "post": {
+        "summary": "POST /api/admin/users/:id/revoke-sessions",
+        "tags": [
+          "admin"
+        ]
+      }
+    },
+    "/api/ai-systems": {
+      "post": {
+        "summary": "POST /api/ai-systems",
+        "tags": [
+          "ai-systems"
+        ]
+      },
+      "get": {
+        "summary": "GET /api/ai-systems",
+        "tags": [
+          "ai-systems"
+        ]
+      }
+    },
+    "/api/ai-systems/:id": {
+      "patch": {
+        "summary": "PATCH /api/ai-systems/:id",
+        "tags": [
+          "ai-systems"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/ai-systems/:id",
+        "tags": [
+          "ai-systems"
+        ]
+      }
+    },
+    "/api/ai-systems/agent": {
+      "post": {
+        "summary": "POST /api/ai-systems/agent",
+        "tags": [
+          "ai-systems"
+        ]
+      }
+    },
+    "/api/ai-systems/agents": {
+      "get": {
+        "summary": "GET /api/ai-systems/agents",
+        "tags": [
+          "ai-systems"
+        ]
+      }
+    },
+    "/api/ai-systems/risk-summary": {
+      "get": {
+        "summary": "GET /api/ai-systems/risk-summary",
+        "tags": [
+          "ai-systems"
+        ]
+      }
+    },
+    "/api/alerts": {
+      "get": {
+        "summary": "List alerts",
+        "tags": [
+          "alerts"
+        ]
+      },
+      "post": {
+        "summary": "Create alert",
+        "tags": [
+          "alerts"
+        ]
+      }
+    },
+    "/api/alerts/:id": {
+      "patch": {
+        "summary": "PATCH /api/alerts/:id",
+        "tags": [
+          "alerts"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/alerts/:id",
+        "tags": [
+          "alerts"
+        ]
+      }
+    },
+    "/api/alerts/:id/deliveries": {
+      "get": {
+        "summary": "GET /api/alerts/:id/deliveries",
+        "tags": [
+          "alerts"
+        ]
+      }
+    },
+    "/api/api-keys": {
+      "get": {
+        "summary": "List API keys",
+        "tags": [
+          "api-keys"
+        ]
+      },
+      "post": {
+        "summary": "Create API key",
+        "tags": [
+          "api-keys"
+        ]
+      }
+    },
+    "/api/api-keys/:id": {
+      "delete": {
+        "summary": "DELETE /api/api-keys/:id",
+        "tags": [
+          "api-keys"
+        ]
+      }
+    },
+    "/api/approvals": {
+      "post": {
+        "summary": "POST /api/approvals",
+        "tags": [
+          "approvals"
+        ]
+      },
+      "get": {
+        "summary": "GET /api/approvals",
+        "tags": [
+          "approvals"
+        ]
+      }
+    },
+    "/api/approvals/:id/approve": {
+      "post": {
+        "summary": "POST /api/approvals/:id/approve",
+        "tags": [
+          "approvals"
+        ]
+      }
+    },
+    "/api/approvals/:id/reject": {
+      "post": {
+        "summary": "POST /api/approvals/:id/reject",
+        "tags": [
+          "approvals"
+        ]
+      }
+    },
+    "/api/audit/export": {
+      "get": {
+        "summary": "Export audit log",
+        "tags": [
+          "audit"
+        ]
+      }
+    },
+    "/api/auth/accept-auditor-invite": {
+      "post": {
+        "summary": "POST /api/auth/accept-auditor-invite",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/accept-invite": {
+      "post": {
+        "summary": "Accept invite",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/auditor-invite": {
+      "get": {
+        "summary": "GET /api/auth/auditor-invite",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/change-email": {
+      "post": {
+        "summary": "POST /api/auth/change-email",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/change-password": {
+      "post": {
+        "summary": "POST /api/auth/change-password",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/forgot-password": {
+      "post": {
+        "summary": "POST /api/auth/forgot-password",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/login": {
+      "post": {
+        "summary": "Log in",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/logout": {
+      "post": {
+        "summary": "POST /api/auth/logout",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/me": {
+      "get": {
+        "summary": "GET /api/auth/me",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/mfa/disable": {
+      "post": {
+        "summary": "POST /api/auth/mfa/disable",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/mfa/recover": {
+      "post": {
+        "summary": "POST /api/auth/mfa/recover",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/mfa/regenerate-recovery-codes": {
+      "post": {
+        "summary": "POST /api/auth/mfa/regenerate-recovery-codes",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/mfa/setup": {
+      "post": {
+        "summary": "POST /api/auth/mfa/setup",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/mfa/status": {
+      "get": {
+        "summary": "GET /api/auth/mfa/status",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/mfa/step-up": {
+      "post": {
+        "summary": "POST /api/auth/mfa/step-up",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/mfa/verify-login": {
+      "post": {
+        "summary": "POST /api/auth/mfa/verify-login",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/mfa/verify-setup": {
+      "post": {
+        "summary": "POST /api/auth/mfa/verify-setup",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/refresh": {
+      "post": {
+        "summary": "POST /api/auth/refresh",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/resend-verification": {
+      "post": {
+        "summary": "POST /api/auth/resend-verification",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/reset-password": {
+      "post": {
+        "summary": "POST /api/auth/reset-password",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/revoke-all": {
+      "post": {
+        "summary": "POST /api/auth/revoke-all",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/sessions": {
+      "get": {
+        "summary": "GET /api/auth/sessions",
+        "tags": [
+          "auth"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/auth/sessions",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/sessions/:id": {
+      "delete": {
+        "summary": "DELETE /api/auth/sessions/:id",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/signup": {
+      "post": {
+        "summary": "Sign up",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/auth/verify-email": {
+      "get": {
+        "summary": "GET /api/auth/verify-email",
+        "tags": [
+          "auth"
+        ]
+      }
+    },
+    "/api/billing/checkout-session": {
+      "post": {
+        "summary": "Create checkout session",
+        "tags": [
+          "billing"
+        ]
+      }
+    },
+    "/api/billing/portal": {
+      "get": {
+        "summary": "Billing portal",
+        "tags": [
+          "billing"
+        ]
+      }
+    },
+    "/api/billing/status": {
+      "get": {
+        "summary": "GET /api/billing/status",
+        "tags": [
+          "billing"
+        ]
+      }
+    },
+    "/api/billing/webhook": {
+      "post": {
+        "summary": "POST /api/billing/webhook",
+        "tags": [
+          "billing"
+        ]
+      }
+    },
+    "/api/compliance/coverage": {
+      "get": {
+        "summary": "Coverage %",
+        "tags": [
+          "compliance"
+        ]
+      }
+    },
+    "/api/compliance/report": {
+      "get": {
+        "summary": "GET /api/compliance/report",
+        "tags": [
+          "compliance"
+        ]
+      }
+    },
+    "/api/compliance/tasks": {
+      "get": {
+        "summary": "List tasks",
+        "tags": [
+          "compliance"
+        ]
+      },
+      "post": {
+        "summary": "POST /api/compliance/tasks",
+        "tags": [
+          "compliance"
+        ]
+      }
+    },
+    "/api/compliance/tasks/:id": {
+      "patch": {
+        "summary": "PATCH /api/compliance/tasks/:id",
+        "tags": [
+          "compliance"
+        ]
+      }
+    },
+    "/api/documents": {
+      "get": {
+        "summary": "GET /api/documents",
+        "tags": [
+          "documents"
+        ]
+      }
+    },
+    "/api/documents/:id": {
+      "get": {
+        "summary": "GET /api/documents/:id",
+        "tags": [
+          "documents"
+        ]
+      },
+      "patch": {
+        "summary": "PATCH /api/documents/:id",
+        "tags": [
+          "documents"
+        ]
+      }
+    },
+    "/api/documents/upload": {
+      "post": {
+        "summary": "POST /api/documents/upload",
+        "tags": [
+          "documents"
+        ]
+      }
+    },
+    "/api/feature-flags": {
+      "get": {
+        "summary": "GET /api/feature-flags",
+        "tags": [
+          "feature-flags"
+        ]
+      }
+    },
+    "/api/feature-flags/:key": {
+      "patch": {
+        "summary": "PATCH /api/feature-flags/:key",
+        "tags": [
+          "feature-flags"
+        ]
+      }
+    },
+    "/api/feature-flags/public": {
+      "get": {
+        "summary": "GET /api/feature-flags/public",
+        "tags": [
+          "feature-flags"
+        ]
+      }
+    },
+    "/api/pilot/activate": {
+      "post": {
+        "summary": "POST /api/pilot/activate",
+        "tags": [
+          "pilot"
+        ]
+      }
+    },
+    "/api/pilot/activations": {
+      "get": {
+        "summary": "GET /api/pilot/activations",
+        "tags": [
+          "pilot"
+        ]
+      }
+    },
+    "/api/pilot/status": {
+      "get": {
+        "summary": "GET /api/pilot/status",
+        "tags": [
+          "pilot"
+        ]
+      }
+    },
+    "/api/questionnaire/ai-assist": {
+      "post": {
+        "summary": "POST /api/questionnaire/ai-assist",
+        "tags": [
+          "questionnaire"
+        ]
+      }
+    },
+    "/api/questionnaire/answer": {
+      "post": {
+        "summary": "Create answer",
+        "tags": [
+          "questionnaire"
+        ]
+      }
+    },
+    "/api/questionnaire/answers": {
+      "get": {
+        "summary": "List answers",
+        "tags": [
+          "questionnaire"
+        ]
+      }
+    },
+    "/api/questionnaire/batch": {
+      "post": {
+        "summary": "Batch questionnaire parsing (template answers)",
+        "tags": [
+          "questionnaire"
+        ]
+      }
+    },
+    "/api/questionnaire/reviews": {
+      "get": {
+        "summary": "GET /api/questionnaire/reviews",
+        "tags": [
+          "questionnaire"
+        ]
+      }
+    },
+    "/api/questionnaire/reviews/:id": {
+      "patch": {
+        "summary": "PATCH /api/questionnaire/reviews/:id",
+        "tags": [
+          "questionnaire"
+        ]
+      }
+    },
+    "/api/questionnaire/reviews/export": {
+      "get": {
+        "summary": "GET /api/questionnaire/reviews/export",
+        "tags": [
+          "questionnaire"
+        ]
+      }
+    },
+    "/api/remediations/:id/accept": {
+      "post": {
+        "summary": "POST /api/remediations/:id/accept",
+        "tags": [
+          "remediations"
+        ]
+      }
+    },
+    "/api/remediations/:id/reject": {
+      "post": {
+        "summary": "POST /api/remediations/:id/reject",
+        "tags": [
+          "remediations"
+        ]
+      }
+    },
+    "/api/reports": {
+      "get": {
+        "summary": "GET /api/reports",
+        "tags": [
+          "reports"
+        ]
+      }
+    },
+    "/api/reports/:id": {
+      "get": {
+        "summary": "GET /api/reports/:id",
+        "tags": [
+          "reports"
+        ]
+      }
+    },
+    "/api/reports/generate": {
+      "post": {
+        "summary": "POST /api/reports/generate",
+        "tags": [
+          "reports"
+        ]
+      }
+    },
+    "/api/risks": {
+      "post": {
+        "summary": "POST /api/risks",
+        "tags": [
+          "risks"
+        ]
+      },
+      "get": {
+        "summary": "GET /api/risks",
+        "tags": [
+          "risks"
+        ]
+      }
+    },
+    "/api/risks/:id": {
+      "patch": {
+        "summary": "PATCH /api/risks/:id",
+        "tags": [
+          "risks"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/risks/:id",
+        "tags": [
+          "risks"
+        ]
+      }
+    },
+    "/api/risks/summary": {
+      "get": {
+        "summary": "GET /api/risks/summary",
+        "tags": [
+          "risks"
+        ]
+      }
+    },
+    "/api/scan-credentials": {
+      "get": {
+        "summary": "List credentials",
+        "tags": [
+          "scan-credentials"
+        ]
+      },
+      "post": {
+        "summary": "Create credential",
+        "tags": [
+          "scan-credentials"
+        ]
+      }
+    },
+    "/api/scan-credentials/:id": {
+      "delete": {
+        "summary": "DELETE /api/scan-credentials/:id",
+        "tags": [
+          "scan-credentials"
+        ]
+      }
+    },
+    "/api/scans": {
+      "get": {
+        "summary": "List scans",
+        "tags": [
+          "scans"
+        ]
+      },
+      "post": {
+        "summary": "Create scan",
+        "tags": [
+          "scans"
+        ]
+      }
+    },
+    "/api/scans/:id": {
+      "get": {
+        "summary": "Get scan",
+        "tags": [
+          "scans"
+        ]
+      }
+    },
+    "/api/scans/:id/assign": {
+      "patch": {
+        "summary": "PATCH /api/scans/:id/assign",
+        "tags": [
+          "scans"
+        ]
+      }
+    },
+    "/api/scans/:id/comments": {
+      "get": {
+        "summary": "List comments",
+        "tags": [
+          "scans"
+        ]
+      },
+      "post": {
+        "summary": "Add comment",
+        "tags": [
+          "scans"
+        ]
+      }
+    },
+    "/api/scans/:id/diff": {
+      "get": {
+        "summary": "Compare scan with previous scan on same target",
+        "tags": [
+          "scans"
+        ]
+      }
+    },
+    "/api/scans/:id/findings/:findingIndex/propose-fix": {
+      "post": {
+        "summary": "POST /api/scans/:id/findings/:findingIndex/propose-fix",
+        "tags": [
+          "scans"
+        ]
+      }
+    },
+    "/api/schedules": {
+      "get": {
+        "summary": "List schedules",
+        "tags": [
+          "schedules"
+        ]
+      },
+      "post": {
+        "summary": "Create schedule",
+        "tags": [
+          "schedules"
+        ]
+      }
+    },
+    "/api/schedules/:id": {
+      "patch": {
+        "summary": "PATCH /api/schedules/:id",
+        "tags": [
+          "schedules"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/schedules/:id",
+        "tags": [
+          "schedules"
+        ]
+      }
+    },
+    "/api/schedules/:id/run": {
+      "post": {
+        "summary": "POST /api/schedules/:id/run",
+        "tags": [
+          "schedules"
+        ]
+      }
+    },
+    "/api/schedules/:id/runs": {
+      "get": {
+        "summary": "GET /api/schedules/:id/runs",
+        "tags": [
+          "schedules"
+        ]
+      }
+    },
+    "/api/share-links": {
+      "post": {
+        "summary": "POST /api/share-links",
+        "tags": [
+          "share-links"
+        ]
+      },
+      "get": {
+        "summary": "GET /api/share-links",
+        "tags": [
+          "share-links"
+        ]
+      }
+    },
+    "/api/share-links/:id": {
+      "delete": {
+        "summary": "DELETE /api/share-links/:id",
+        "tags": [
+          "share-links"
+        ]
+      }
+    },
+    "/api/share-links/:id/events": {
+      "get": {
+        "summary": "GET /api/share-links/:id/events",
+        "tags": [
+          "share-links"
+        ]
+      }
+    },
+    "/api/share/:token": {
+      "get": {
+        "summary": "GET /api/share/:token",
+        "tags": [
+          "share"
+        ]
+      }
+    },
+    "/api/share/:token/pdf": {
+      "get": {
+        "summary": "GET /api/share/:token/pdf",
+        "tags": [
+          "share"
+        ]
+      }
+    },
+    "/api/sso": {
+      "get": {
+        "summary": "Get SSO config",
+        "tags": [
+          "sso"
+        ]
+      },
+      "post": {
+        "summary": "Set SSO config",
+        "tags": [
+          "sso"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/sso",
+        "tags": [
+          "sso"
+        ]
+      }
+    },
+    "/api/tenant-keys": {
+      "get": {
+        "summary": "List tenant keys",
+        "tags": [
+          "tenant-keys"
+        ]
+      },
+      "post": {
+        "summary": "Create tenant key",
+        "tags": [
+          "tenant-keys"
+        ]
+      }
+    },
+    "/api/tenants/auditors": {
+      "get": {
+        "summary": "GET /api/tenants/auditors",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/auditors/:id": {
+      "delete": {
+        "summary": "DELETE /api/tenants/auditors/:id",
+        "tags": [
+          "tenants"
+        ]
+      },
+      "patch": {
+        "summary": "PATCH /api/tenants/auditors/:id",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/auditors/invite": {
+      "post": {
+        "summary": "POST /api/tenants/auditors/invite",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/downgrade": {
+      "post": {
+        "summary": "POST /api/tenants/downgrade",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/export": {
+      "get": {
+        "summary": "GET /api/tenants/export",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/invite": {
+      "post": {
+        "summary": "Invite member",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/me": {
+      "get": {
+        "summary": "Get tenant info",
+        "tags": [
+          "tenants"
+        ]
+      },
+      "patch": {
+        "summary": "Update tenant settings",
+        "tags": [
+          "tenants"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/tenants/me",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/me/region": {
+      "post": {
+        "summary": "POST /api/tenants/me/region",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/members": {
+      "get": {
+        "summary": "List members",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/members/:id": {
+      "patch": {
+        "summary": "PATCH /api/tenants/members/:id",
+        "tags": [
+          "tenants"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/tenants/members/:id",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/pause": {
+      "post": {
+        "summary": "POST /api/tenants/pause",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/tenants/regional-pricing": {
+      "post": {
+        "summary": "POST /api/tenants/regional-pricing",
+        "tags": [
+          "tenants"
+        ]
+      }
+    },
+    "/api/trust/badge/:slug": {
+      "get": {
+        "summary": "Verified badge SVG",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/deflects": {
+      "get": {
+        "summary": "GET /api/trust/deflects",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/events": {
+      "get": {
+        "summary": "Trust events",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/graph": {
+      "get": {
+        "summary": "GET /api/trust/graph",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/graph/impact": {
+      "get": {
+        "summary": "GET /api/trust/graph/impact",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/graph/timeline": {
+      "get": {
+        "summary": "GET /api/trust/graph/timeline",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/passport/:slug": {
+      "get": {
+        "summary": "GET /api/trust/passport/:slug",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/public/:slug": {
+      "get": {
+        "summary": "Public trust center",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/public/:slug/status": {
+      "get": {
+        "summary": "Machine-readable trust status",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/public/directory": {
+      "get": {
+        "summary": "Trust directory",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/score": {
+      "post": {
+        "summary": "Trust score",
+        "tags": [
+          "trust"
+        ]
+      },
+      "get": {
+        "summary": "GET /api/trust/score",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/trust/score/explain": {
+      "get": {
+        "summary": "GET /api/trust/score/explain",
+        "tags": [
+          "trust"
+        ]
+      }
+    },
+    "/api/vendors": {
+      "post": {
+        "summary": "POST /api/vendors",
+        "tags": [
+          "vendors"
+        ]
+      },
+      "get": {
+        "summary": "GET /api/vendors",
+        "tags": [
+          "vendors"
+        ]
+      }
+    },
+    "/api/vendors/:id": {
+      "patch": {
+        "summary": "PATCH /api/vendors/:id",
+        "tags": [
+          "vendors"
+        ]
+      },
+      "delete": {
+        "summary": "DELETE /api/vendors/:id",
+        "tags": [
+          "vendors"
+        ]
+      }
+    },
+    "/api/vendors/:id/fetch-trust": {
+      "post": {
+        "summary": "POST /api/vendors/:id/fetch-trust",
+        "tags": [
+          "vendors"
+        ]
+      }
+    },
+    "/api/vendors/:id/report": {
+      "get": {
+        "summary": "GET /api/vendors/:id/report",
+        "tags": [
+          "vendors"
+        ]
+      }
+    },
+    "/api/webhooks": {
+      "get": {
+        "summary": "List webhooks",
+        "tags": [
+          "webhooks"
+        ]
+      },
+      "post": {
+        "summary": "Create webhook",
+        "tags": [
+          "webhooks"
+        ]
+      }
+    },
+    "/api/webhooks/:id": {
+      "delete": {
+        "summary": "DELETE /api/webhooks/:id",
+        "tags": [
+          "webhooks"
+        ]
+      }
+    }
+  }
+}

@@ -38,8 +38,8 @@
 - Twitter poll: "What's your biggest security concern? (SQLi, XSS, compliance, something else)"
 
 **Week 3: Partnership Outreach**
-- DM Vercel team: "We're building on Cloudflare - would love to collaborate"
-- Reach out to Vercel/Netlify: "ShieldStack integrates well with..."
+- DM Cloudflare team: "We're building on Cloudflare - would love to collaborate"
+- Reach out to Cloudflare/Netlify: "ShieldStack integrates well with..."
 - Look for complementary tools to partner with
 
 **Week 3: Press & PR**
@@ -57,8 +57,8 @@
 ## Month 3: Partnerships & Sales
 
 **Week 1: Integration Launches**
-- Add ShieldStack badge to Vercel/Netlify showcases
-- Mention in Vercel's partner program (if applicable)
+- Add ShieldStack badge to Cloudflare/Netlify showcases
+- Mention in Cloudflare's partner program (if applicable)
 - Look for API partnerships (Stripe, HubSpot, etc.)
 
 **Week 2: Outbound Sales**

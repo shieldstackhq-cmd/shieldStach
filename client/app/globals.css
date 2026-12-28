@@ -1,16 +1,121 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: system-ui, -apple-system, sans-serif; background: #0a0a0a; color: #fff; }
-.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
-.card { background: #1a1a1a; border-radius: 8px; padding: 20px; margin: 10px 0; }
-.btn { background: #3b82f6; color: #fff; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; }
-.btn:hover { background: #2563eb; }
-.input { width: 100%; padding: 10px; margin: 8px 0; border-radius: 6px; border: 1px solid #333; background: #111; color: #fff; }
-.link { color: #3b82f6; text-decoration: none; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
-h1 { margin-bottom: 20px; }
-h2 { margin-bottom: 15px; }
-p { margin-bottom: 10px; line-height: 1.5; }
-.status { display: inline-block; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
-.status.completed { background: #16a34a; }
-.status.pending { background: #ca8a04; }
-.status.failed { background: #dc2626; }
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+* { box-sizing: border-box; }
+
+html, body {
+  background: #09090B;
+  color: #FAFAFA;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  width: 100%;
+}
+
+/* Design tokens */
+:root {
+  --bg-page: #09090B;
+  --bg-card: #111115;
+  --bg-elevated: #18181F;
+  --accent: #7C3AED;
+  --accent-hover: #8B5CF6;
+  --text-primary: #FAFAFA;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  --border: #27272A;
+  --border-hover: rgba(124,58,237,0.4);
+  --success: #10B981;
+  --warning: #EAB308;
+  --high: #F97316;
+  --critical: #EF4444;
+  --info: #38BDF8;
+}
+
+/* Card */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  transition: border-color 0.2s;
+}
+.card:hover {
+  border-color: var(--border-hover);
+}
+
+/* Status dot with glow */
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 6px currentColor;
+}
+
+/* Pill button */
+.btn-pill {
+  border-radius: 9999px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tabular nums */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 500ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #0A0A0A inset;
+  -webkit-text-fill-color: #F5F3EF;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,42 +1,40 @@
-# ShieldStack Press Release
+# ShieldX Press Release
 
 **FOR IMMEDIATE RELEASE**
 
-**Contact:** ShieldStack HQ
+**Contact:** ShieldX HQ
 **Email:** shieldstackhq@gmail.com
-**Phone:** (555) 555-SHIELD
 
-**ShieldStack Launches — OWASP Top 10 Protection for SaaS Startups**
+**ShieldX Launches — Security Readiness for SaaS Startups**
 
-SAN FRANCISCO — [Date] — ShieldStack, a multi-tenant SaaS security and compliance platform, today announced its launch. The platform automatically protects SaaS startups from OWASP Top 10 vulnerabilities and streamlines SOC2/GDPR compliance.
+SAN FRANCISCO — [Date] — ShieldX, a multi-tenant SaaS security readiness platform, today announced its launch. The product helps 1–50 person SaaS teams prepare for security reviews with template questionnaire answers, 10 fetch-based OWASP checks, and SOC 2 / GDPR / HIPAA readiness checklists. ShieldX is pre-audit: it does not claim SOC 2 attestation, HIPAA compliance, or ISO 27001 certification for itself.
 
 **The Problem**
-SaaS founders face a difficult choice: invest $50K-$100K+ in compliance certification or risk losing deals due to security concerns. 36% of founders report difficulty converting prospects due to security concerns. Multi-tenancy data leakage is among the top cyber threats facing modern SaaS companies.
+SaaS founders face a difficult choice: invest in compliance certification or risk losing deals due to security concerns. Security questionnaires and basic scan evidence take time that small teams do not have.
 
 **The Solution**
-ShieldStack provides automated security scanning, compliance dashboards, and multi-tenant isolation by design. The platform:
-- Detects SQL injection, XSS, and security misconfigurations automatically
-- Generates audit-ready SOC2/GDPR compliance reports
-- Enforces tenant data isolation at the database level
-- Integrates with CI/CD pipelines for continuous protection
-- Provides real-time security scores and findings
+ShieldX provides:
+- Template answers for security questionnaires, with a 0–100 template match score (not a guarantee that the control exists in your company)
+- 10 fetch-based OWASP checks: headers, access, injection, manifest, auth, logging, design, integrity, ssrf, and cookie flags
+- Tenant-isolated Postgres queries; every SQL query is required to filter tenant_id from the JWT
+- A CLI that can post findings as a PR comment and suggest fixes for A05 header findings
+- SOC 2 / GDPR / HIPAA readiness checklists (ShieldX does not certify compliance)
 
 **Built for Founders, by Founders**
-ShieldStack was built in 8 weeks by a single founder with full-stack + security expertise. The platform runs on Neon Postgres (serverless) and Vercel Workers, making it instantly deployable and highly scalable.
+ShieldX was built by a single founder. The platform runs on Neon Postgres (serverless) and Cloudflare Workers.
 
-"We bootstrapped ShieldStack because we saw fellow founders lose customer deals simply because they couldn't prove their software was secure," said Yatich Brian, founder of ShieldStack. "Security shouldn't be a barrier to growth. Our platform gives startups the protection they need, when they need it, at a price they can afford."
+"We bootstrapped ShieldX because we saw fellow founders spend weeks preparing for security reviews," said Yatich Brian, founder of ShieldX. "Security readiness should be accessible to small teams. We show exactly what our checks do, and what they do not do."
 
 **Availability**
-ShieldStack is available immediately at shieldstack.com. A free tier offers one security scan per month. Pro and Enterprise plans unlock unlimited scans, multi-tenant management, and dedicated compliance support.
+ShieldX is available immediately at shieldstack.com. A free tier offers one security scan per month.
 
-**About ShieldStack**
-ShieldStack is a SaaS security and compliance platform founded in 2026, headquartered in [City, State]. The company's mission is to make enterprise-grade security accessible to every SaaS startup, regardless of size or budget.
+**About ShieldX**
+ShieldX is a SaaS security readiness platform founded in 2026, headquartered in [City, State]. Automated scans are not a penetration test or a complete security assessment.
 
 ### ###
 
 For media inquiries, interview requests, or more information, please contact:
-ShieldStack HQ
-Founder, ShieldStack
+ShieldX HQ
+Founder, ShieldX
 shieldstackhq@gmail.com
-(555) 555-SHIELD
 shieldstack.com

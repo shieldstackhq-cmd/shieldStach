@@ -1,0 +1,26 @@
+name = "shieldstack-api"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat", "nodejs_compat_populate_process_env"]
+
+[vars]
+ENVIRONMENT = "production"
+FOUNDER_EMAIL = "founder@shieldstack.dev"
+
+# Secrets to set via wrangler secret put:
+# DATABASE_URL (Neon pooled connection string)
+# JWT_SECRET
+# GITHUB_TOKEN (for PR comments)
+
+[[ratelimits]]
+name = "AUTH_RATE_LIMITER"
+namespace_id = "1004"
+simple = { limit = 5, period = 60 }
+
+[[ratelimits]]
+name = "SHARE_RATE_LIMITER"
+namespace_id = "1005"
+simple = { limit = 60, period = 60 }
+
+[triggers]
+crons = ["0 * * * *"]

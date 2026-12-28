@@ -14,6 +14,7 @@ build/
 .env.local
 .env.production
 .env.development
+.dev.vars
 
 # Logs
 npm-debug.log*
@@ -39,3 +40,38 @@ drizzle/
 
 # Vercel
 .vercel/
+
+# build artifacts (additional)
+.next.bak/
+client/.next/
+client/.next.bak/
+client/out/
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# wrangler / miniflare
+.wrangler/
+scanner/.wrangler/
+*.pid
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# test artifacts
+test-results/
+client/test-results/
+playwright-report/
+
+# accidental literal ~ directory (from a bad shell redirect)
+~/
+
+# node_modules (nested)
+client/node_modules/
+*/node_modules/
+
+# local agent/skill assets and lockfiles
+client/.agents/
+skills-lock.json
+client/skills-lock.json

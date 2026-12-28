@@ -1,0 +1,7 @@
+{
+  "name": "shieldex-scanner",
+  "compatibility_date": "2026-01-01",
+  "compatibility_flags": ["python_workers", "disable_python_external_sdk", "disable_python_no_global_handlers"],
+  "main": "main.py",
+  "workers_dev": false
+}

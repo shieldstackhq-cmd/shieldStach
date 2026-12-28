@@ -6,14 +6,15 @@
 - [ ] Set up Neon database account
 - [ ] Get DATABASE_URL connection string
 - [ ] Set JWT_SECRET in environment
-- [ ] Deploy backend to Vercel Workers (`cd server && vercel deploy`)
-- [ ] Deploy frontend to Vercel Pages (`cd client && vercel --prod`)
+- [ ] Deploy backend to Cloudflare Workers (`export NODE_OPTIONS="--dns-result-order=ipv4first"
+cd ~/saas && npx wrangler deploy`)
+- [ ] Deploy frontend to Cloudflare Pages (`cd client && npm run build && CLOUDFLARE_API_KEY=... npx wrangler pages deploy out --project-name=shieldstack-client`)
 - [ ] Configure custom domain (shieldstack.com)
-- [ ] Set up Vercel analytics for high availability
+- [ ] Set up Cloudflare analytics for high availability
 - [ ] Run drizzle-kit push to create database tables
 - [ ] Test all API endpoints (signup, login, tenants, scans)
-- [ ] Run pentest script: `./scripts/pentest.sh https://shieldstack.com`
-- [ ] Set up monitoring (Vercel Analytics, error tracking)
+- [ ] Run pentest script: `./scripts/pentest.sh http://localhost:8787`
+- [ ] Set up monitoring (Cloudflare Analytics, error tracking)
 
 ### Marketing
 - [ ] Create Twitter/X account (@shieldstack)
@@ -100,8 +101,8 @@
 ## Month 2-3: Scale
 
 ### Product
-- [ ] Add AI-powered vulnerability detection
-- [ ] Implement real-time compliance monitoring
+- [ ] Evaluate model-assisted triage (roadmap — not built)
+- [ ] Implement scheduled compliance reminders (roadmap — not built)
 - [ ] Add team collaboration features
 - [ ] Create mobile-responsive dashboard
 - [ ] Add API documentation (Swagger/OpenAPI)
@@ -179,8 +180,8 @@
 ## Next Immediate Actions
 
 1. **Today:** Set up Neon account, get DATABASE_URL
-2. **Tomorrow:** Deploy backend to Vercel Workers
-3. **Day 3:** Deploy frontend to Vercel Pages
+2. **Tomorrow:** Deploy backend to Cloudflare Workers
+3. **Day 3:** Deploy frontend to Cloudflare Pages
 4. **Day 4:** Test everything end-to-end
 5. **Day 5:** Run pentest script, fix any issues
 6. **Day 6:** Write launch blog post

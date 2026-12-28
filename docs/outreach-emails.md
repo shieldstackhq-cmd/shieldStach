@@ -14,7 +14,7 @@ I'm building ShieldStack, a multi-tenant SaaS security and compliance platform t
 - Multi-tenancy data leakage is top cyber threat
 
 **What we've built (8 weeks, 1 engineer):**
-- Full-stack SaaS on Neon Postgres + Vercel
+- Full-stack SaaS on Neon Postgres + Cloudflare
 - OWASP Top 10 integrated by design
 - Multi-tenant architecture with tenant isolation
 - Security scanning (sqlmap + nmap pentest ready)
@@ -69,7 +69,7 @@ Quick note on ShieldStack — we're building the OWASP Top 10 compliance platfor
 **In 30 seconds:**
 - Protects from SQLi, XSS, misconfiguration by default
 - Multi-tenant isolation, ready for SOC2 audit
-- Built on Neon Postgres + Vercel (8 weeks, 1 engineer)
+- Built on Neon Postgres + Cloudflare (8 weeks, 1 engineer)
 - $500K seed round, $1M ARR target by late 2027
 
 If this fits your portfolio, happy to send a 5-minute deck.
@@ -98,7 +98,7 @@ Launching ShieldStack today — the first security platform built specifically f
 
 **Problem:** 36% of SaaS founders can't convert prospects due to security concerns. Compliance (SOC2, GDPR) costs $50K-$100K annually — too much for early-stage startups.
 
-**Solution:** ShieldStack automates security scanning, generates audit-ready reports, and enforces tenant isolation. Built on Neon Postgres + Vercel. OWASP controls by default.
+**Solution:** ShieldStack automates security scanning, generates audit-ready reports, and enforces tenant isolation. Built on Neon Postgres + Cloudflare. OWASP controls by default.
 
 **Who it's for:** SaaS founders, CTOs, security engineers at early-stage to growth companies.
 
@@ -116,7 +116,7 @@ Launching ShieldStack today — the first security platform built specifically f
 
 Hi [Name],
 
-Most SaaS startups can't get SOC2 certified. It costs $50K-$100K and takes 6+ months. That's why most founders skip it — until a deal falls through because of security concerns.
+Most SaaS startups can't complete a SOC 2 audit. It costs $50K-$100K and takes 6+ months. That's why most founders skip it — until a deal falls through because of security concerns.
 
 ShieldStack changes that. We automate the hard parts:
 - OWASP Top 10 security scanning (by default)

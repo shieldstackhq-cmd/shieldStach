@@ -1,0 +1,47 @@
+name: Smoke E2E
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run smoke e2e
+        run: node scripts/smoke-e2e.mjs
+        env:
+          API_BASE: ${{ vars.API_BASE || 'https://shieldstack-api.shieldstalk.workers.dev' }}
+          FRONTEND_URL: ${{ vars.FRONTEND_URL || 'https://shieldex.dev' }}
+          SUPERADMIN_TOKEN: ${{ secrets.SUPERADMIN_TOKEN }}
+          SUPERADMIN_EMAIL: ${{ secrets.SUPERADMIN_EMAIL }}
+          SUPERADMIN_PASSWORD: ${{ secrets.SUPERADMIN_PASSWORD }}
+
+  e2e:
+    needs: smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install client dependencies
+        working-directory: client
+        run: npm ci
+      - name: Install Playwright Chromium
+        working-directory: client
+        run: npx playwright install --with-deps chromium
+      - name: Run live Playwright e2e flows
+        working-directory: client
+        run: npx playwright test __tests__/e2e.test.ts --reporter=line
+        env:
+          E2E_LIVE: "1"
+          FRONTEND_URL: ${{ vars.FRONTEND_URL || 'https://shieldex.dev' }}
+          API_BASE: ${{ vars.API_BASE || 'https://shieldstack-api.shieldstalk.workers.dev' }}
