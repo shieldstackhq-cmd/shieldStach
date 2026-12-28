@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@paddle/paddle-js": "^1.6.6",
-    "axios": "1.22.0",
+    "axios": "1.23.0",
     "jspdf": "^4.2.1",
     "lucide-react": "^1.94.0",
     "next": "16.5.3",
