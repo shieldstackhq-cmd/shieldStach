@@ -1,3 +1,8 @@
 name = "shieldex-client"
 pages_build_output_dir = "out"
 compatibility_date = "2026-12-19"
+
+[vars]
+NEXT_PUBLIC_PADDLE_CLIENT_TOKEN = "test_6066b7779a8100ce7a75b107fe7"
+NEXT_PUBLIC_PADDLE_ENV = "sandbox"
+NEXT_PUBLIC_API_URL = "https://shieldstack-api.shieldstalk.workers.dev"
